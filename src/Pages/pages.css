@@ -110,13 +110,38 @@ ul li {
   margin-bottom: 20px;
 }
 
-.interest-section ul li span:first-child {
-  padding-right: 2px;
+.about-icon {
+  display: inline-flex;
+  align-items: center;
+  color: #9a9b9d;
+  padding-right: 8px;
+  vertical-align: middle;
 }
-
+.about-icon svg {
+  width: 18px;
+  height: 18px;
+}
+.interest-section .interest-icon {
+  display: inline-flex;
+  align-items: center;
+  color: #9a9b9d;
+  padding-right: 8px;
+  vertical-align: middle;
+}
+.interest-section .interest-icon svg {
+  width: 18px;
+  height: 18px;
+}
 .education-section .college {
   padding-bottom: 0;
   margin-bottom: 0;
+}
+.education-school {
+  display: inline-flex;
+  align-items: center;
+}
+.education-school .about-icon {
+  flex-shrink: 0;
 }
 .education-section .college .course {
   padding: 5px 0 5px 30px;
