@@ -1,0 +1,24 @@
+import "./pages.css";
+
+const Home = () => {
+  return (
+    <>
+      <title>Prem PS</title>
+      <div className="hero-container">
+        <div className="data">
+          <h1>Hey, I'm Prem 👋</h1>
+          <p>
+            Building backend systems and web applications with a focus on clean
+            architecture, reliability, and performance.
+          </p>
+          <p>Love learning and bringing creative ideas to life 😎</p>
+        </div>
+        <div className="pic">
+          <img src="/img2.png" alt="profile-pic-Prem" />
+        </div>
+      </div>
+    </>
+  );
+};
+
+export default Home;

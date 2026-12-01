@@ -1,0 +1,243 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+h1 {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-weight: 400;
+  text-decoration: underline;
+  margin-bottom: 35px;
+  font-size: 35px;
+}
+p {
+  font-size: 17px;
+  color: #9a9b9d;
+  padding-bottom: 20px;
+}
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+
+  position: relative;
+}
+.hero-container .data {
+  width: 60%;
+}
+.pic {
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+.pic img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.line {
+  width: 100%;
+  height: 1px;
+  opacity: 15%;
+  background-color: #9a9b9d;
+  margin-top: 5rem;
+}
+
+.title h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.body {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.link-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.lists {
+  margin-left: 30px;
+  color: #9a9b9d;
+}
+.lists ul li a {
+  padding: 0 0 0 5px;
+  color: skyblue;
+  text-decoration: underline;
+}
+.lists ul li span {
+  font-size: 16px;
+}
+ul li {
+  padding-bottom: 10px;
+}
+
+.section-head {
+  color: #e5e7eb;
+  font-weight: 400;
+  font-size: 20px;
+}
+.section-head h3 {
+  margin-bottom: 20px;
+}
+
+.interest-section ul li span:first-child {
+  padding-right: 2px;
+}
+
+.education-section .college {
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+.education-section .college .course {
+  padding: 5px 0 5px 30px;
+  margin-bottom: 0;
+}
+.education-section .college .expected-date {
+  padding: 3px 0 5px 50px;
+  font-style: italic;
+  font-size: 15px;
+}
+
+.title .llot-h {
+  margin: 0;
+  padding: 0;
+}
+
+.data {
+  margin-top: 20px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.lesson-header-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.year-heading {
+  color: #636363;
+  padding-bottom: 24px;
+  font-size: 19px;
+}
+
+.lesson-title {
+  font-weight: normal;
+  color: #ffffff;
+}
+.lesson-date {
+  padding-bottom: 0;
+}
+
+.lesson-item-link {
+  margin: 0;
+  padding: 0;
+}
+
+.lesson-item {
+  margin-bottom: 32px;
+}
+
+.back-link {
+  padding: 0;
+}
+.back-button {
+  padding: 5px;
+  border-radius: 10px;
+  width: 0px;
+  transition: all 0.3s;
+}
+
+.back-button:hover {
+  border-radius: 1px;
+  padding: 5px;
+  background: #636363;
+  width: 50px;
+}
+
+.lesson-main-title {
+  font-weight: bold;
+  text-decoration: none;
+  margin-bottom: 10px;
+}
+
+.date-time {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.lesson-inner-head {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+body {
+  transition: background 0.3s ease;
+}
+/* .image-container img {
+  width: 420px;
+  border-radius: 8px;
+} */
+.image-container {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  height: auto;
+  margin-bottom: 40px;
+}
+.img {
+  width: 500px;
+  cursor: zoom-in;
+  transition: width 0.3s ease;
+}
+
+.image-container.expanded .img {
+  width: 100%;
+  cursor: zoom-out;
+}
+
+.content-list-wrapper {
+  margin-top: 30px;
+}
+
+.list-title {
+  margin-bottom: 10px;
+}
+
+.ol {
+  padding-left: 30px;
+}
+
+.list-li {
+  padding-bottom: 10px;
+}
