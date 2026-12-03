@@ -5,6 +5,7 @@ import LLOT from "./Pages/LLOT";
 import About from "./Pages/About";
 import LessonDetail from "./Pages/LessonDetail";
 import College from "./Pages/College";
+import Project from "./Pages/Project";
 
 const App = () => {
   return (
@@ -16,6 +17,7 @@ const App = () => {
           <Route path="/llot/:id" element={<LessonDetail />} />
           <Route path="/about" element={<About />} />
           <Route path="/college" element={<College />} />
+           <Route path="/projects" element={<Project />} />
         </Routes>
       </Layout>
     </BrowserRouter>

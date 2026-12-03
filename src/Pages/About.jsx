@@ -104,7 +104,7 @@ const About = () => {
           </p>
         </div>
       </div>
-      <Link to={"/college"}>Certifications & Projects →</Link>
+      <Link className="project-link" to={"/projects"}>Certifications & Projects →</Link>
     </>
   );
 };
